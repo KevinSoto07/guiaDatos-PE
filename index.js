@@ -24,22 +24,3 @@ rl.question("Ingrese la primer nota: ", (n1) =>{
 })
 })
 })
-
-// EJERCICIO 2
-
-rl.question("Ingrese la cantidad de kilómetros: ", (km) =>{
-    const millas = parseFloat(km) * 0.621371;
-    console.log(`En millas son: ${millas}`);
-    rl.close();
-    
-})
-
-// EJERCICIO 3
-
-rl.question("Precio unitario del producto: ", (precio) =>{
-    rl.question("Cantidad: ", (cantidad) =>{
-        const total = parseFloat(precio)*parseInt(cantidad);
-        console.log(`El total es: $${total}`);
-        rl.close();
-    })
-})
